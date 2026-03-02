@@ -1,0 +1,10 @@
+No multiprocessing: 0.000169 seconds
+Multiprocessing: 0.12784840000676923
+
+big numbers:
+Multiprocessing: 0.14133500000752974
+No multiprocessing: 0.02907079999567941
+
+Even bigger:
+Multiprocessing: 1.1569234000053257
+No multiprocessing: 7.044194399990374
